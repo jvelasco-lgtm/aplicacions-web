@@ -9,7 +9,8 @@
 ---
 
 ## 1. Enllaç a la ruta de Google Maps
-* **Ruta completa (Barcelona – Niça – Florència – Roma – Venècia – Barcelona):** [Enganxa aquí el teu enllaç de Google Maps]
+* **Ruta completa (Barcelona – Niça – Florència – Roma – Venècia – Barcelona):** https://maps.app.goo.gl/adV7BHVirNhBpnro6
+
 
 ---
 
