@@ -24,7 +24,7 @@
 **IMAP** sincronitza els correus directament amb el servidor en temps real: si llegeixes, esborres o etiquetes un missatge des d'un dispositiu, el canvi es reflecteix a tots els altres i els correus es mantenen al servidor. En canvi, **POP3** descarrega els missatges al dispositiu local i, per defecte, els esborra del servidor, fent que només estiguin disponibles en aquell equip.
 
 ### 1.3 Configuració d'etiquetes, filtres i resposta automàtica
-* Etiqueta `institut` en color verd, 5 filtres configurats (`puig`, `publicitat`, 2 professors importants) i resposta automàtica (`Estic de vacances!`).
+* Etiqueta `institut` en color verd, 5 filtres configurats (`puig`, `publicitat`, 2 professors importants i `viatge`) i resposta automàtica (`Estic de vacances!`).
 ![Configuració Gmail](captures/f1_f2_gmail_config.png)
 
 ![Filtres de Gmail](captures/f1_filtres.png)
