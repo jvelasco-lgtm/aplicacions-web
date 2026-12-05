@@ -27,6 +27,8 @@
 * Etiqueta `institut` en color verd, 5 filtres configurats (`puig`, `publicitat`, 2 professors importants) i resposta automàtica (`Estic de vacances!`).
 ![Configuració Gmail](captures/f1_f2_gmail_config.png)
 
+![Filtres de Gmail](captures/f1_filtres.png)
+
 ---
 
 ## Fase 2: Comprovar l'accés
