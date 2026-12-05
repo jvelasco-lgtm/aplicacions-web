@@ -65,7 +65,7 @@
 
 ### 3.1 Enllaços del projecte
 * **Ruta de Google Maps (7 dies, anada i tornada):** [https://maps.app.goo.gl/adV7BHVirNhBpnro6](https://maps.app.goo.gl/adV7BHVirNhBpnro6)
-* **Full de càlcul del pressupost (Google Sheets):** `[Enganxa aquí l'enllaç del Google Sheets]`
+* **Full de càlcul del pressupost (Google Sheets):** `https://docs.google.com/spreadsheets/d/1APuTFVpBs0KL7sHNmwqpcJU-yvTjTKQXD1LzY7F7F1E/edit?usp=sharing`
 
 ### 3.2 Explicació de la funció `IF` al pressupost
 La funció `=IF(B5<=1500; "Dins del pressupost"; "T'has passat")` avalua una condició lògica en tres parts:
