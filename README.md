@@ -92,6 +92,8 @@ La funció `=IF(B5<=1500; "Dins del pressupost"; "T'has passat")` avalua una con
 ### 4.1 Verificació en dues passes (2FA)
 ![Verificació en dos passos](captures/f4_2fa.png)
 
+![Permisos del full de càlcul](captures/f4_permisos_full.png)
+
 ### 4.2 Pregunta sobre permisos de compartició
 **Quina diferència hi ha entre compartir el full amb «qualsevol que tingui l'enllaç» i amb persones concretes, i quina has triat i per què?**
 
