@@ -80,6 +80,8 @@ La funció `=IF(B5<=1500; "Dins del pressupost"; "T'has passat")` avalua una con
 ### 3.3 Captures del calendari (`CALENDARI_JEAN_PIERRE_VELASCO`)
 ![Calendari propi](captures/f3_calendari_propi.png)
 ![Calendari compartit](captures/f3_calendari_compartit.png)
+
+![Calendari vist pel company](captures/f3_calendari_company.png)
 ![Invitació amb resposta](captures/f3_invitacio.png)
 ![Llista de tasques](captures/f3_tasques.png)
 
