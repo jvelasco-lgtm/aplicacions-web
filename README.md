@@ -53,8 +53,8 @@
 | 1 | Creació etiqueta `institut` color verd | Apareix al menú lateral en verd | OK |
 | 2 | Filtre paraula `puig` → etiqueta `institut` | El correu rep l'etiqueta automàticament | OK |
 | 3 | Filtre `publicitat` → `Promocions` (ometre entrada) | No apareix a la safata principal | OK |
-| 4 | Filtre Professor 1 → marcar com a important | Marca groga d'important activa | OK |
-| 5 | Filtre Professor 2 → marcar com a important | Marca groga d'important activa | OK |
+| 4 | Filtre Professor 1 → marcar com a important | Marca groga d'important activa | Pendent |
+| 5 | Filtre Professor 2 → marcar com a important | Marca groga d'important activa | Pendent |
 | 6 | Resposta automàtica de vacances activa | Respon `Estic de vacances!` | OK |
 | 7 | Verificació estat accés IMAP al compte | Estat comprovat a la configuració | OK |
 | 8 | Enviament de correu des de compte secundari | Arriba correctament al compte del centre | OK |
